@@ -31,11 +31,25 @@ Take Home Assignment
      - Fields:
        - libraryName
        - books (List<Book>)
+
      - Methods:
+        - constructor(libraryName)
        - addBook(Book book): adds a Book object to the library list
        - displayAllBooks(): displays all books in the library
        - searchBookByTitle(String title): searches for a book by title and returns the matching Book object
 
+in Main class:
+  4.  Create two library Objects:
+            1. City Library
+            2. School Library
+
+  5. add 5 books to each library object
+
+  6. test those methods of each library objecty:
+        displayAllBooks()
+        searchByTitle()
+
+  7. Create Pull request
 
 
 OOP:
