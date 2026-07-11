@@ -1,61 +1,50 @@
 package practices;
 
-import java.util.ArrayList;
-
 public class Main {
 
     public static void main(String[] args) {
 
-        Book book1 = new Book("The Alchemist", "Paulo Coelho", 15.99);
-        Book book2 = new Book("Atomic Habits", "James Clear", 18.5);
-        Book book3 = new Book("Clean Code", "Robert C. Martin", 32.0);
+        Library cityLibrary = new Library("City Library");
+        Library schoolLibrary = new Library("School Library");
 
-        System.out.println(book1);
-        System.out.println(book2);
-        System.out.println(book3);
-        //book3.price = -100;
+        cityLibrary.addBook(new Book("The Alchemist", "Paulo Coelho", 15.99));
+        cityLibrary.addBook(new Book("Atomic Habits", "James Clear", 18.50));
+        cityLibrary.addBook(new Book("Clean Code", "Robert C. Martin", 32.00));
+        cityLibrary.addBook(new Book("The Hobbit", "J.R.R. Tolkien", 19.99));
+        cityLibrary.addBook(new Book("1984", "George Orwell", 14.50));
 
-       // System.out.println(book3.getTitle());
-        //book3.price = 28.5;
-       // book3.setPrice(-28.5);
+        schoolLibrary.addBook(new Book("Java Programming", "Kuzzat Altay", 25.86));
+        schoolLibrary.addBook(new Book("Introduction to Biology", "Jane Smith", 29.99));
+        schoolLibrary.addBook(new Book("Basic Mathematics", "John Miller", 21.50));
+        schoolLibrary.addBook(new Book("World History", "Mary Johnson", 27.75));
+        schoolLibrary.addBook(new Book("English Grammar", "David Brown", 17.99));
 
-        System.out.println("--------------------------------");
+        cityLibrary.displayAllBooks();
 
-        ArrayList<Book> books = new ArrayList<>();
-        books.add(book1);
-        books.add(book2);
-        books.add(book3);
-        books.add( new Book("Java Programming", "Kuzzat Altay", 25.86));
+        System.out.println("----------------------------");
 
-        System.out.println(books);
+        schoolLibrary.displayAllBooks();
 
-        System.out.println("-----------------------------");
+        System.out.println("----------------------------");
 
-        for (Book eachBook : books) {
-            System.out.println(eachBook.getTitle() + " : $" + eachBook.getPrice());
+        Book cityBook = cityLibrary.searchBookByTitle("Atomic Habits");
+
+        if (cityBook != null) {
+            System.out.println("Book found in City Library:");
+            System.out.println(cityBook);
+        } else {
+            System.out.println("Book not found in City Library.");
         }
 
+        System.out.println("----------------------------");
 
+        Book schoolBook = schoolLibrary.searchBookByTitle("Java Programming");
 
+        if (schoolBook != null) {
+            System.out.println("Book found in School Library:");
+            System.out.println(schoolBook);
+        } else {
+            System.out.println("Book not found in School Library.");
+        }
     }
-
 }
-
-
-/*
-    {
-      "title": "The Alchemist",
-      "author": "Paulo Coelho",
-      "price": 15.99
-    },
-    {
-      "title": "Atomic Habits",
-      "author": "James Clear",
-      "price": 18.5
-    },
-    {
-      "title": "Clean Code",
-      "author": "Robert C. Martin",
-      "price": 32.0
-    }
- */
