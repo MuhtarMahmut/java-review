@@ -13,6 +13,11 @@ public class Main {
         System.out.println(book1);
         System.out.println(book2);
         System.out.println(book3);
+        //book3.price = -100;
+
+       // System.out.println(book3.getTitle());
+        //book3.price = 28.5;
+       // book3.setPrice(-28.5);
 
         System.out.println("--------------------------------");
 
@@ -24,7 +29,11 @@ public class Main {
 
         System.out.println(books);
 
+        System.out.println("-----------------------------");
 
+        for (Book eachBook : books) {
+            System.out.println(eachBook.getTitle() + " : $" + eachBook.getPrice());
+        }
 
 
 
