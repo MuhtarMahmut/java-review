@@ -1,0 +1,22 @@
+{
+  "libraryName": "City Library",
+
+  "books": [
+    {
+      "title": "The Alchemist",
+      "author": "Paulo Coelho",
+      "price": 15.99
+    },
+    {
+      "title": "Atomic Habits",
+      "author": "James Clear",
+      "price": 18.5
+    },
+    {
+      "title": "Clean Code",
+      "author": "Robert C. Martin",
+      "price": 32.0
+    }
+  ]
+
+}
